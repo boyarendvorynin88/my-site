@@ -1,31 +1,31 @@
 <!DOCTYPE html>
-<язык html="ру">
-<заголовок>
- <мета-кодировка="UTF-8">
- <заголовок>документа</title>
- <ссылка rel="таблица стилей", ссылка href="style.css">
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
- <навигация>
- <a ссылка="index.html">Читать</a>
- <a href="random.html" class="активный">Это</a>
- </nav>
+    <nav>
+        <a href="index.html">Рулетка</a>
+        <a href="random.html" class="active">Число</a>
+    </nav>
 
- <div class="контейнер по центру">
- <div class="карточка">
- <идентификатор элемента="Повторное отображение">?</div>
- <класс элемента="строка">
- <тип ввода="число", идентификатор="минимальное значение", значение="1">
- <тип ввода="число" id="Максимальное значение" value="100">
- деленья
- <div class="btns">
- <идентификатор кнопки="genBtn", класс="первичный">Сгенерировать</кнопка>
- <идентификатор кнопки="resetGenBtn", класс="вторичный">Сброс</кнопка>
- деленья
- деленья
- деленья
+    <div class="container centered">
+        <div class="card">
+            <div id="resDisplay">?</div>
+            <div class="row">
+                <input type="number" id="minVal" value="1">
+                <input type="number" id="maxVal" value="100">
+            </div>
+            <div class="btns">
+                <button id="genBtn" class="primary">Сгенерировать</button>
+                <button id="resetGenBtn" class="secondary">Сброс</button>
+            </div>
+        </div>
+    </div>
 
- <script src="main.js"></скрипт>
+    <script src="main.js"></script>
 
-</тело>
+</body>
 </html>
