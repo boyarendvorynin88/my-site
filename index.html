@@ -1,36 +1,36 @@
 <!DOCTYPE html>
-<язык html="ру">
-<заголовок>
-    <мета-кодировка="UTF-8">
-    <заголовок>документа</title>
-    <ссылка rel="таблица стилей", ссылка href="style.css">
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <nav>
-        <a ссылка="index.html" class="active">Рулетка</a>
-        <a href="random.html">Это</a>
+        <a href="index.html" class="active">Рулетка</a>
+        <a href="random.html">Число</a>
     </nav>
 
-    <div class="контейнер">
-    <div class="колесная коробка">
-    <div class="указатель"></div>
-        <идентификатор холста="колесо", ширина="400", высота="400"></холст>
- деленья
+    <div class="container">
+        <div class="wheel-box">
+            <div class="pointer"></div>
+            <canvas id="wheel" width="400" height="400"></canvas>
+        </div>
 
- <div class="панель">
- <h3>Варианты</h3>
- <текстовое поле id="параметры", строки="10">Вариант 1
+        <div class="panel">
+            <h3>Варианты</h3>
+            <textarea id="options" rows="10">Вариант 1
 Вариант 2
 Вариант 3
-Параметр 4</текстовая область>
- <div class="btns">
- <идентификатор кнопки="spinBtn", класс="primary">Крутить</кнопка>
- <идентификатор кнопки="resetWheelBtn" класс="вторичный">Сброс</кнопка>
- деленья
- деленья
- деленья
+Вариант 4</textarea>
+            <div class="btns">
+                <button id="spinBtn" class="primary">Крутить</button>
+                <button id="resetWheelBtn" class="secondary">Сброс</button>
+            </div>
+        </div>
+    </div>
 
- <script src="main.js"></скрипт>
-
-</тело>
+    <script src="main.js"></script>
+    
+</body>
 </html>
