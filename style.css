@@ -1,63 +1,116 @@
-основной текст {
- поля: 0;
-семейство шрифтов: без засечек;
- фон: #121212;
-цвет: #e0e0e0;
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background: #121212;
+    color: #e0e0e0;
 }
 
-навигация {
-фон: #1f1f1f;
-отступы: 20 пикселей;
- выравнивание текста: по центру;
- нижняя граница: 2 пикселя, сплошная #333;
+nav {
+    background: #1f1f1f;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #333;
 }
 
-навигация {
- текстовое оформление: отсутствует;
- цвет: #777;
- поля: 0,15 пикселя;
- размер шрифта: полужирный;
- размер шрифта: 18 пикселей;
+nav a {
+    text-decoration: none;
+    color: #777;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 18px;
 }
 
-навигатор a.активен {
-цвет: #00e5ff;
+nav a.active {
+    color: #00e5ff;
 }
 
-.контейнер {
-дисплей: гибкий;
- обосновать-содержание: по центру;
- выровнять-элементы: по центру;
- отступ: 60 пикселей;
- разрыв: 40 пикселей;
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+    gap: 40px;
 }
 
-.контейнер.по центру {
-высота: 60vh;
+.container.centered {
+    height: 60vh;
 }
 
-.колесная коробка {
-положение: относительное;
+.wheel-box {
+    position: relative;
 }
 
-#колесо {
-радиус границы: 50%;
- граница: сплошная 8 пикселей #252525;
- переход: преобразование 4s cubic-безье(0.1, 0, 0.2, 1);
+#wheel {
+    border-radius: 50%;
+    border: 8px solid #252525;
+    transition: transform 4s cubic-bezier(0.1, 0, 0.2, 1);
 }
 
-.указатель {
-положение: абсолютное;
- вверху: -15 пикселей;
- осталось: 50%;
- преобразование: translateX(-50%);
- ширина: 0;
-высота: 0;
-левая граница: 15 пикселей сплошная прозрачная;
- граница справа: 15 пикселей, сплошная прозрачная;
- верхняя граница: 30 пикселей, сплошная #ff1744;
- z-индекс: 5;
+.pointer {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-top: 30px solid #ff1744;
+    z-index: 5;
 }
 
-.панель, .карточка {
-фон: #1
+.panel, .card {
+    background: #1f1f1f;
+    padding: 30px;
+    border-radius: 12px;
+    width: 300px;
+    box-shadow: 10px 25px rgba(0,0,0,0.4);
+}
+
+textarea, input {
+    background: #2a2a2a;
+    border: 1px solid #444;
+    color: white;
+    padding: 12px;
+    border-radius: 6px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.btns {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    flex: 1;
+}
+
+.primary {
+    background: #00e5ff;
+    color: #121212;
+}
+
+.secondary {
+    background: #333;
+    color: white;
+}
+
+#resDisplay {
+    font-size: 100px;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #00e5ff;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
